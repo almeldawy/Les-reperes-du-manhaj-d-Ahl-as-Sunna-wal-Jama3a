@@ -1,0 +1,44 @@
+{
+  "name": "Les repères du manhaj d'Ahl as-Sunna wal-Jamâʿa",
+  "short_name": "Maʿâlim",
+  "description": "Traduction française de « Maʿâlim manhaj Ahl as-Sunna wal-Jamâʿa » du Cheikh Sâlih ibn Fawzân Al-Fawzân, avec le texte arabe — lisible hors connexion.",
+  "lang": "fr",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#0d2c22",
+  "background_color": "#0d2c22",
+  "categories": [
+    "books",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
