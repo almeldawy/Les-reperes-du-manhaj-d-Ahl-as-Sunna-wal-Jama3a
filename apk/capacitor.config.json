@@ -1,0 +1,9 @@
+{
+  "appId": "fr.almeldawy.maalimmanhaj",
+  "appName": "Repères du manhaj",
+  "webDir": "www",
+  "android": {
+    "adjustMarginsForEdgeToEdge": "force",
+    "backgroundColor": "#f7f3ea"
+  }
+}
